@@ -1,0 +1,1 @@
+Aquí incluimos la información acerca de como funciona el acceso al servidor ftp y como va
