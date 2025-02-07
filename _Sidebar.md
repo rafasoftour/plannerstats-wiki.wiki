@@ -1,2 +1,2 @@
 Accesos rápidos.
-[Inicion](/Home)
+[Inicion](./Home)
