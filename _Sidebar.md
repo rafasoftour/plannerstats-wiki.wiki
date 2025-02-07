@@ -1,1 +1,2 @@
-Barra lateral
+Accesos rápidos.
+[Inicion](/Home)
